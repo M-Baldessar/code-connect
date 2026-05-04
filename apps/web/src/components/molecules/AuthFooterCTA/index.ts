@@ -1,0 +1,1 @@
+export { AuthFooterCTA } from './AuthFooterCTA'

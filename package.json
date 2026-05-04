@@ -1,0 +1,18 @@
+{
+  "name": "code-connect",
+  "private": true,
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "web:dev": "pnpm --filter web dev",
+    "web:build": "pnpm --filter web build",
+    "web:preview": "pnpm --filter web preview",
+    "web:lint": "pnpm --filter web lint",
+    "next:dev": "pnpm --filter nextjs dev",
+    "next:build": "pnpm --filter nextjs build",
+    "next:start": "pnpm --filter nextjs start",
+    "next:lint": "pnpm --filter nextjs lint",
+    "dev": "pnpm --parallel --filter \"*\" dev",
+    "build": "pnpm --filter web build && pnpm --filter nextjs build",
+    "lint": "pnpm --parallel --filter \"*\" lint"
+  }
+}
